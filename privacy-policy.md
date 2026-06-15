@@ -37,4 +37,4 @@ We may update this policy as needed. Changes will be posted here with an updated
 
 Contact
 
-For questions about this policy, contact: [YOUR_EMAIL@example.com]
+For questions about this policy, contact: support@aiotouchsoftwares.com
